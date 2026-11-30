@@ -1,0 +1,7 @@
+/out/
+
+# keep repo small: source PNGs and archives are not runtime assets
+projects/edina-dawn/portraits/*/standee/*.png
+projects/edina-dawn/portraits/*/standee/thumbs/
+_archive-snapshot/
+_history/
